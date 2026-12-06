@@ -159,7 +159,7 @@ Full details are in `reports/insights_summary.md`.
 5. **West leads** with a 32% share and 14.9% margin; **Central has the weakest margin** at 7.9%.
 
 ## 10. Demo video and requirement checklist
-- Demo video: **[add your YouTube / Drive link here]** (script: `docs/DEMO_VIDEO_SCRIPT.md`)
+- Demo video: **** (script: `docs/DEMO_VIDEO_SCRIPT.md`)
 - Every requirement mapped to a file: [`REQUIREMENTS_CHECKLIST.md`](REQUIREMENTS_CHECKLIST.md)
 
 ## 11. Dashboard preview

@@ -1,0 +1,5 @@
+SQL> @sql/00_create_user.sql
+
+User created.
+
+Grant succeeded.

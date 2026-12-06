@@ -1,0 +1,4 @@
+C:\>sqlplus -v
+
+SQL*Plus: Release 21.0.0.0.0 - Production
+Version 21.3.0.0.0

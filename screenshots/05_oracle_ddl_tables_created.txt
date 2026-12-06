@@ -1,0 +1,7 @@
+SQL> @sql/01_ddl.sql
+
+PL/SQL procedure successfully completed.
+
+Table created. (x5: dim_customer, dim_product, dim_location, dim_date, fact_sales)
+
+Index created. (x4)

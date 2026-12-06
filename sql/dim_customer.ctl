@@ -1,0 +1,6 @@
+OPTIONS (SKIP=1)
+LOAD DATA CHARACTERSET UTF8
+INFILE 'data/dim_customer.csv'
+TRUNCATE INTO TABLE dim_customer
+FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"' TRAILING NULLCOLS
+(customer_id, customer_name, segment)

@@ -1,0 +1,144 @@
+QL> @sql/04_analysis_queries.sql
+
+TOTAL_SALES TOTAL_PROFIT PROFIT_MARGIN_PCT TOTAL_ORDERS AVG_ORDER_VALUE UNITS_SOLD  CUSTOMERS
+----------- ------------ ----------------- ------------ --------------- ---------- ----------
+ 2296919.49    286409.08             12.47         5009          458.56      37871     793
+
+
+PRODUCT_NAME                                            CATEGORY                SALES     PROFIT SALES_RANK
+------------------------------------------------------- ------------------------------ ---------- ---------- ----------
+Canon imageCLASS 2200 Advanced Copier                   Technology           61599.82   25199.93           1
+Fellowes PB500 Electric Punch Plastic Comb Binding Mach Office Supplies      27453.38    7753.04           2
+ine with Manual Bind
+
+Cisco TelePresence System EX90 Videoconferencing Unit   Technology           22638.48   -1811.08           3
+HON 5400 Series Task Chairs for Big and Tall            Furniture            21870.58           0          4
+GBC DocuBind TL300 Electric Binding System              Office Supplies      19823.48    2233.51           5
+GBC Ibimaster 500 Manual ProClick Binding System        Office Supplies       19024.5     760.98           6
+Hewlett Packard LaserJet 3310 Copier                    Technology           18839.69    6983.88           7
+HP Designjet T520 Inkjet Large Format Printer - 24" Col Technology            18374.9    4094.98           8
+or
+
+GBC DocuBind P400 Electric Binding System               Office Supplies      17965.07   -1878.17           9
+High Speed Automatic Electric Letter Opener             Office Supplies      17030.31        -262         10
+
+10 rows selected.
+
+
+YR_MONT      SALES RUNNING_TOTAL MOM_GROWTH_PCT
+------- ---------- ------------- --------------
+2014-01    14236.9       14236.9
+2014-02    4519.89      18756.79         -68.25
+2014-03   55691.01       74447.8        1132.13
+2014-04   28013.97     102461.77          -49.7
+2014-05   23648.29     126110.06         -15.58
+2014-06   34595.13     160705.18          46.29
+2014-07   33946.39     194651.58          -1.88
+2014-08   27909.47     222561.05         -17.78
+2014-09   81777.35      304338.4         193.01
+2014-10   31453.39     335791.79         -61.54
+2014-11   78628.72     414420.51         149.98
+2014-12   69545.62     483966.13         -11.55
+2015-01   18174.08      502140.2         -73.87
+2015-02   11951.41     514091.61         -34.24
+2015-03   38726.25     552817.86         224.03
+2015-04   34195.21     587013.07          -11.7
+2015-05   30131.69     617144.76         -11.88
+2015-06   24797.29     641942.05          -17.7
+2015-07   28765.33     670707.38             16
+2015-08   36898.33     707605.71          28.27
+2015-09   64595.92     772201.63          75.06
+2015-10   31404.92     803606.55         -51.38
+2015-11   75972.56     879579.11         141.91
+2015-12   74919.52     954498.64          -1.39
+2016-01   18542.49     973041.13         -75.25
+2016-02   22978.82     996019.94          23.93
+2016-03   51715.88    1047735.82         125.06
+2016-04   38750.04    1086485.86         -25.07
+2016-05   56987.73    1143473.58          47.06
+2016-06   40344.53    1183818.12          -29.2
+2016-07   39261.96    1223080.08          -2.68
+2016-08   31115.37    1254195.45         -20.75
+2016-09   73410.02    1327605.48         135.93
+2016-10   59687.75    1387293.22         -18.69
+2016-11   79411.97    1466705.19          33.05
+2016-12   96999.04    1563704.23          22.15
+2017-01   43971.37    1607675.61         -54.67
+2017-02   20301.13    1627976.74         -53.83
+2017-03   58872.35    1686849.09            190
+2017-04   36521.54    1723370.63         -37.96
+2017-05   44261.11    1767631.74          21.19
+2017-06   52981.73    1820613.47           19.7
+2017-07   45264.42    1865877.88         -14.57
+2017-08   63120.89    1928998.77          39.45
+2017-09   87866.65    2016865.42           39.2
+2017-10   77776.92    2094642.34         -11.48
+2017-11  118447.83    2213090.17          52.29
+2017-12   83829.32    2296919.49         -29.23
+
+48 rows selected.
+
+
+REGION          SALES     PROFIT MARGIN_PCT SALES_SHARE_PCT
+---------- ---------- ---------- ---------- ---------------
+West        725457.82  108418.45       14.9           31.58
+East        678499.87   91534.84       13.5           29.54
+Central     501239.89   39706.36        7.9           21.82
+South       391721.91   46749.43       11.9           17.05
+
+
+CATEGORY                             YEAR      SALES    YOY_PCT
+------------------------------ ---------- ---------- ----------
+Furniture                            2014  156911.48
+Furniture                            2015  170518.24       8.67
+Furniture                            2016  198901.44      16.65
+Furniture                            2017  215387.27       8.29
+Office Supplies                      2014  151776.41
+Office Supplies                      2015  137233.46      -9.58
+Office Supplies                      2016  183939.98      34.03
+Office Supplies                      2017  246097.18      33.79
+Technology                           2014  175278.23
+Technology                           2015  162780.81      -7.13
+Technology                           2016  226364.18      39.06
+Technology                           2017  271730.81      20.04
+
+12 rows selected.
+
+
+REGION     PRODUCT_NAME                                                 SALES
+---------- ------------------------------------------------------- ----------
+Central    Canon imageCLASS 2200 Advanced Copier                     17499.95
+East       Canon imageCLASS 2200 Advanced Copier                     30099.91
+South      Cisco TelePresence System EX90 Videoconferencing Unit     22638.48
+West       Canon imageCLASS 2200 Advanced Copier                     13999.96
+
+
+DISCOU      LINES      SALES     PROFIT MARGIN_PCT
+------ ---------- ---------- ---------- ----------
+0%           4798 1087908.47   320987.6       29.5
+1-20%        3803  846522.24  100785.47       11.9
+21-40%        459  233856.53  -35805.41      -15.3
+>40%          933  128632.25  -99558.59      -77.4
+
+
+CUSTOMER_NAME                                                SEGMENT               SALES         RNK
+------------------------------------------------------------ -------------------- ---------- ----------
+Sean Miller                                                  Home Office        25043.05           1
+Tamara Chand                                                 Corporate          19052.22           2
+Raymond Buch                                                 Consumer           15117.34           3
+Tom Ashbrook                                                 Home Office        14595.62           4
+Adrian Barton                                                Consumer           14473.57           5
+Ken Lonsdale                                                 Consumer           14175.23           6
+Sanjit Chand                                                 Consumer           14142.33           7
+Hunter Lopez                                                 Consumer            12873.3           8
+Sanjit Engle                                                 Consumer           12209.44           9
+Christopher Conant                                           Consumer           12129.07          10
+
+10 rows selected.
+
+
+SUB_CATEGORY                        SALES     PROFIT
+------------------------------ ---------- ----------
+Tables                          206965.53  -17725.48
+Bookcases                          114880   -3472.56
+Supplies                         46673.54    -1189.1

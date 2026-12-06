@@ -1,0 +1,10 @@
+SQL> host sql\02_load_data.bat
+...
+Commit point reached - logical record count 9993
+
+Table FACT_SALES:
+  9993 Rows successfully loaded.
+
+Check the log file:
+  sql\logs\fact_sales.log
+for more information about the load.
